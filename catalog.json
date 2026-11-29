@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "m3uUrl": "",
+  "channels": [
+    {
+      "name": "NASA TV Public",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/512px-NASA_logo.svg.png",
+      "url": "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8",
+      "group": "علوم وفضاء",
+      "userAgent": "",
+      "referer": ""
+    },
+    {
+      "name": "DW English",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Deutsche_Welle_symbol_2012.svg/512px-Deutsche_Welle_symbol_2012.svg.png",
+      "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
+      "group": "أخبار عالمية",
+      "userAgent": "",
+      "referer": ""
+    },
+    {
+      "name": "France 24 Arabic",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/France_24_logo.svg/512px-France_24_logo.svg.png",
+      "url": "https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8",
+      "group": "أخبار عالمية",
+      "userAgent": "",
+      "referer": ""
+    },
+    {
+      "name": "Al Jazeera English",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f2/Aljazeera_eng.svg/512px-Aljazeera_eng.svg.png",
+      "url": "https://live-hls-web-aje.getaj.net/AJE/index.m3u8",
+      "group": "أخبار عالمية",
+      "userAgent": "",
+      "referer": ""
+    }
+  ],
+  "events": [
+    {
+      "teamLeft": "NASA Live",
+      "teamLeftLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/512px-NASA_logo.svg.png",
+      "teamRight": "Space Station",
+      "teamRightLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/512px-NASA_logo.svg.png",
+      "status": "مباشر الآن",
+      "league": "البث الفضائي المفتوح",
+      "commentator": "بث رسمي",
+      "channel": "NASA TV Public"
+    },
+    {
+      "teamLeft": "France 24",
+      "teamLeftLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/France_24_logo.svg/512px-France_24_logo.svg.png",
+      "teamRight": "النشرة المسائية",
+      "teamRightLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/France_24_logo.svg/512px-France_24_logo.svg.png",
+      "status": "مباشر الآن",
+      "league": "أخبار دولية",
+      "commentator": "استوديو مباشر",
+      "channel": "France 24 Arabic"
+    }
+  ]
+}
