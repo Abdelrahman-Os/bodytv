@@ -5,7 +5,7 @@
     {
       "name": "NASA TV Public",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/512px-NASA_logo.svg.png",
-      "url": "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8",
+      "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8",
       "group": "علوم وفضاء",
       "userAgent": "",
       "referer": ""
